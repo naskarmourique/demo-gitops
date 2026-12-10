@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: demo-app
-          image: naskarmourique/demo-app:latest
+          image: naskarmourique/demo-app:0259291879e291dce4c210ae2382f13c39935cbd
           ports:
             - containerPort: 8080
