@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: demo-app
-          image: yourdockerhubusername/demo-app:latest
+          image: naskarmourique/demo-app:latest
           ports:
             - containerPort: 8080
